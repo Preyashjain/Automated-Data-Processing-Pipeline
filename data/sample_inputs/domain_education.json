@@ -1,0 +1,122 @@
+[
+  {
+    "id": "edu-001",
+    "domain": "education",
+    "text": "Curriculum design for introductory computer science course includes programming fundamentals and algorithmic thinking. Assessment methods include quizzes, projects, and exams.",
+    "source": "course_design"
+  },
+  {
+    "id": "edu-002",
+    "domain": "education",
+    "text": "Student learning outcomes measured using standardized test scores. Mathematics achievement improved 15% year-over-year. Reading comprehension scores remained stable.",
+    "source": "student_assessment"
+  },
+  {
+    "id": "edu-003",
+    "domain": "education",
+    "text": "Online learning platform supports 50K students across 120 courses. Course completion rate 78%. Student satisfaction scores average 4.3 out of 5.",
+    "source": "e-learning"
+  },
+  {
+    "id": "edu-004",
+    "domain": "education",
+    "text": "Teacher professional development program focuses on evidence-based instructional practices. Participants from 25 schools completed 40-hour training. Follow-up coaching provided.",
+    "source": "professional_development"
+  },
+  {
+    "id": "edu-005",
+    "domain": "education",
+    "text": "Higher education institutions adopted competency-based progression allowing students to advance at own pace. Degree completion time reduced by average 18 months.",
+    "source": "higher_education"
+  },
+  {
+    "id": "edu-006",
+    "domain": "education",
+    "text": "Early childhood development program emphasizes language and literacy skills development. Participant cohort showed 25% improvement in phonological awareness.",
+    "source": "early_childhood"
+  },
+  {
+    "id": "edu-007",
+    "domain": "education",
+    "text": "Special education services deliver individualized education plans to 8,500 students. Inclusion rate 65% with resource room support for identified students.",
+    "source": "special_education"
+  },
+  {
+    "id": "edu-008",
+    "domain": "education",
+    "text": "School-based mental health services provide counseling to 15% of student population. Early intervention reduced suspensions 22%. Referral rate to external services 8%.",
+    "source": "student_support"
+  },
+  {
+    "id": "edu-009",
+    "domain": "education",
+    "text": "Literacy intervention program targets struggling readers using phonemic awareness activities. Growth monitoring shows students gained 1.5 grade levels in reading.",
+    "source": "literacy"
+  },
+  {
+    "id": "edu-010",
+    "domain": "education",
+    "text": "STEAM education integration combines science, technology, engineering, art, and mathematics. Project-based learning increased student engagement and achievement.",
+    "source": "stem_education"
+  },
+  {
+    "id": "edu-011",
+    "domain": "education",
+    "text": "College and career readiness program supports 500 students annually. Postsecondary enrollment rate 92%. College persistence rate tracked at three-year mark 68%.",
+    "source": "college_prep"
+  },
+  {
+    "id": "edu-012",
+    "domain": "education",
+    "text": "Culturally responsive teaching practices implemented across 45 classrooms. Student achievement gaps between demographic groups narrowed by 8 percentage points.",
+    "source": "diversity_inclusion"
+  },
+  {
+    "id": "edu-013",
+    "domain": "education",
+    "text": "Virtual tutoring platform matches students with qualified educators. Session completion rate 85%. Student performance improvement average 1.2 grade levels.",
+    "source": "tutoring_services"
+  },
+  {
+    "id": "edu-014",
+    "domain": "education",
+    "text": "Dual enrollment program enables 200 high school students to earn college credits. Participating students graduated 1 year earlier on average.",
+    "source": "dual_enrollment"
+  },
+  {
+    "id": "edu-015",
+    "domain": "education",
+    "text": "Gifted and talented program identification process using multiple measures. Program serves 8% of student population. Advanced learners pursue accelerated coursework.",
+    "source": "gifted_education"
+  },
+  {
+    "id": "edu-016",
+    "domain": "education",
+    "text": "Science education lab equipment upgraded with modern instrumentation. Student experimentation time increased 40%. Hands-on learning engagement improved significantly.",
+    "source": "science_labs"
+  },
+  {
+    "id": "edu-017",
+    "domain": "education",
+    "text": "Language acquisition program teaches Mandarin Chinese to 600 elementary students. Immersion approach shows 3x better retention compared to traditional instruction.",
+    "source": "language_learning"
+  },
+  {
+    "id": "edu-018",
+    "domain": "education",
+    "text": "Arts education classes include music, visual arts, and performing arts. Attendance in arts programs correlated with higher standardized test scores.",
+    "source": "arts_education"
+  },
+  {
+    "id": "edu-019",
+    "domain": "education",
+    "text": "Parent engagement initiative increased volunteer participation by 35%. Family involvement strongly correlates with student achievement gains.",
+    "source": "parent_engagement"
+  },
+  {
+    "id": "edu-020",
+    "domain": "education",
+    "text": "Adult education program serves working adults pursuing high school equivalency. Graduation rate 72%. Employment outcomes tracked with 85% in employment post-program.",
+    "source": "adult_learning"
+  }
+]

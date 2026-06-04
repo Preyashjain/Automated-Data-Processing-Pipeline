@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fin-001",
+    "domain": "finance",
+    "text": "Q3 2024 earnings report shows net income increase of 12% compared to prior year. Revenue reached $2.3 billion driven by strong performance in retail banking. Earnings per share improved to $1.85.",
+    "source": "investor_relations"
+  },
+  {
+    "id": "fin-002",
+    "domain": "finance",
+    "text": "Bond portfolio duration of 6.5 years with weighted average yield 4.2%. Credit quality maintained at A- rating. Modified duration indicates 6.5% price change per 100bp interest rate move.",
+    "source": "fixed_income"
+  },
+  {
+    "id": "fin-003",
+    "domain": "finance",
+    "text": "Equity market volatility index VIX trading at 18.5 reflecting moderate market uncertainty. Correlation between stocks and bonds negative at -0.15. Portfolio rebalancing recommended.",
+    "source": "market_analysis"
+  },
+  {
+    "id": "fin-004",
+    "domain": "finance",
+    "text": "Currency exchange rate EUR/USD at 1.0945. Federal Reserve maintained interest rates at 4.5%-4.75%. Inflation expectations for 2024 revised down to 2.8% from 3.2%.",
+    "source": "fx_trading"
+  },
+  {
+    "id": "fin-005",
+    "domain": "finance",
+    "text": "Asset allocation strategy: 60% equities, 30% fixed income, 10% alternatives. Rebalancing triggered after equity gains pushed allocation to 65%. Target risk level maintained at 7% annual volatility.",
+    "source": "wealth_management"
+  },
+  {
+    "id": "fin-006",
+    "domain": "finance",
+    "text": "Corporate debt issuance of $1.5 billion investment-grade bonds at 4.8% coupon. Credit spread over treasuries at 185 basis points. Issue oversubscribed 2.3x indicating strong demand.",
+    "source": "debt_capital_markets"
+  },
+  {
+    "id": "fin-007",
+    "domain": "finance",
+    "text": "Dividend discount model valuation implies fair value of $65 per share. Current price $58 suggests 12% upside. Growth rate assumption 5% based on historical averages.",
+    "source": "equity_research"
+  },
+  {
+    "id": "fin-008",
+    "domain": "finance",
+    "text": "Merger and acquisition transaction value $4.8 billion. Synergies estimated at $250 million annually to be realized over 18 months. Deal expected to be accretive to earnings in year 2.",
+    "source": "investment_banking"
+  },
+  {
+    "id": "fin-009",
+    "domain": "finance",
+    "text": "Private equity fund IRR of 22.5% over 5-year holding period. Multiple on invested capital 2.8x. Fund size $500 million with 15 portfolio companies.",
+    "source": "alternative_investments"
+  },
+  {
+    "id": "fin-010",
+    "domain": "finance",
+    "text": "Cryptocurrency Bitcoin trading at $42,850 with 24-hour volume $28 billion. Ethereum at $2,245 showing correlation 0.65 with Bitcoin. Market capitalization topped $1.1 trillion.",
+    "source": "digital_assets"
+  },
+  {
+    "id": "fin-011",
+    "domain": "finance",
+    "text": "Pension fund liability discount rate increased to 4.5% from 3.8%. Funded status improved to 95% from 91% due to asset gains. Contribution rate revised down by 200 basis points.",
+    "source": "pension_accounting"
+  },
+  {
+    "id": "fin-012",
+    "domain": "finance",
+    "text": "Value-at-risk model shows potential loss of $2.5 million at 95% confidence level. Expected shortfall at 99% confidence $3.8 million. Stress testing shows resilience to 3% rate shock.",
+    "source": "risk_management"
+  },
+  {
+    "id": "fin-013",
+    "domain": "finance",
+    "text": "Insurance underwriting shows loss ratio 65% and combined ratio 92%. Premium growth 8% year-over-year. Claim frequency declining while severity increasing.",
+    "source": "underwriting"
+  },
+  {
+    "id": "fin-014",
+    "domain": "finance",
+    "text": "Real estate index fund showing yield of 3.5% with dividend growth rate 4.2%. Property portfolio occupancy rate 94%. Average cap rate across holdings 5.1%.",
+    "source": "real_estate"
+  },
+  {
+    "id": "fin-015",
+    "domain": "finance",
+    "text": "Credit card fraud detection system flagged 12 transactions as suspicious. False positive rate 2.1% compared to industry average 3.5%. Machine learning model accuracy 98.7%.",
+    "source": "payments"
+  },
+  {
+    "id": "fin-016",
+    "domain": "finance",
+    "text": "Loan portfolio average interest rate 5.75% with duration 4.2 years. Delinquency rate 1.8%. Loss-given-default assumption 45% based on historical recovery rates.",
+    "source": "credit_analysis"
+  },
+  {
+    "id": "fin-017",
+    "domain": "finance",
+    "text": "Mutual fund performance: 1-year return 9.5%, 3-year return 7.8% annualized, 5-year 6.2%. Benchmark comparison shows alpha of 1.2% annually. Expense ratio 0.85%.",
+    "source": "asset_management"
+  },
+  {
+    "id": "fin-018",
+    "domain": "finance",
+    "text": "Treasury yield curve inverted with 10-year at 3.8% and 2-year at 4.1%. Historical precedent suggests economic slowdown possible within 6-12 months.",
+    "source": "macro_economics"
+  },
+  {
+    "id": "fin-019",
+    "domain": "finance",
+    "text": "Options implied volatility 22% suggesting market expects 4% move in next month. Put call ratio 1.2 indicating bullish sentiment. Volatility skew favors out-of-money puts.",
+    "source": "derivatives_trading"
+  },
+  {
+    "id": "fin-020",
+    "domain": "finance",
+    "text": "Cash flow statement shows positive operating cash flow $850 million. Capital expenditure $420 million. Free cash flow $430 million available for shareholder returns.",
+    "source": "financial_reporting"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "leg-001",
+    "domain": "legal",
+    "text": "Contract interpretation dispute regarding force majeure clause. Pandemics specifically enumerated but other epidemiological events excluded. Court ruled narrow interpretation applies.",
+    "source": "litigation"
+  },
+  {
+    "id": "leg-002",
+    "domain": "legal",
+    "text": "Non-compete agreement enforceability challenged in three states. Reasonable restrictions on geographic scope, duration, and customer base upheld in two jurisdictions, struck down in one.",
+    "source": "employment_law"
+  },
+  {
+    "id": "leg-003",
+    "domain": "legal",
+    "text": "Patent infringement claim brought against competitor alleging misuse of proprietary algorithm. Claim chart demonstrates substantial similarity in function and structure.",
+    "source": "intellectual_property"
+  },
+  {
+    "id": "leg-004",
+    "domain": "legal",
+    "text": "Securities fraud complaint alleges material misstatement regarding revenue recognition. Plaintiff class certified with 45,000 members. Discovery produced 250,000 documents.",
+    "source": "securities"
+  },
+  {
+    "id": "leg-005",
+    "domain": "legal",
+    "text": "Environmental remediation liability assessed at $25 million. Phase I environmental site assessment identified soil and groundwater contamination. Responsible party negotiations ongoing.",
+    "source": "environmental_law"
+  },
+  {
+    "id": "leg-006",
+    "domain": "legal",
+    "text": "Corporate acquisition agreement includes representations and warranties covering financial statements, contracts, and regulatory compliance. Indemnification cap 15% of purchase price.",
+    "source": "corporate_transactions"
+  },
+  {
+    "id": "leg-007",
+    "domain": "legal",
+    "text": "Product liability complaint alleges defective design causing personal injury. Manufacturer argues inadequate user warnings. Expert testimony regarding reasonable alternative designs scheduled.",
+    "source": "product_liability"
+  },
+  {
+    "id": "leg-008",
+    "domain": "legal",
+    "text": "Bankruptcy petition filed by company with liabilities $500 million and assets $180 million. Chapter 11 reorganization plan proposes creditor recovery of 40 cents on dollar.",
+    "source": "bankruptcy"
+  },
+  {
+    "id": "leg-009",
+    "domain": "legal",
+    "text": "Intellectual property licensing agreement grants exclusive territory rights for North America. Royalty rate 8% of net sales with annual minimum $2 million.",
+    "source": "licensing"
+  },
+  {
+    "id": "leg-010",
+    "domain": "legal",
+    "text": "Regulatory investigation by Securities Exchange Commission regarding insider trading. Trading occurred five days before material non-public information announcement.",
+    "source": "regulatory_compliance"
+  },
+  {
+    "id": "leg-011",
+    "domain": "legal",
+    "text": "Divorce proceedings involving contested asset division. Marital property includes real estate valued at $2.1 million and retirement accounts $850 thousand.",
+    "source": "family_law"
+  },
+  {
+    "id": "leg-012",
+    "domain": "legal",
+    "text": "Criminal prosecution for wire fraud involving schemes to defraud investors. Restitution ordered $12 million. Sentencing guidelines suggest 10-15 year prison term.",
+    "source": "criminal_law"
+  },
+  {
+    "id": "leg-013",
+    "domain": "legal",
+    "text": "Trade secret misappropriation lawsuit filed against former employee. Evidence shows unauthorized copying of confidential source code and technical specifications.",
+    "source": "commercial_litigation"
+  },
+  {
+    "id": "leg-014",
+    "domain": "legal",
+    "text": "Real property dispute over boundary line interpretation. Adverse possession claim rejected due to lack of open and notorious occupancy. Quiet title action filed.",
+    "source": "real_estate_law"
+  },
+  {
+    "id": "leg-015",
+    "domain": "legal",
+    "text": "Immigration petition for skilled worker visa classification. Labor certification requirement satisfied. Prevailing wage determination $78,500 annually for software engineer position.",
+    "source": "immigration"
+  },
+  {
+    "id": "leg-016",
+    "domain": "legal",
+    "text": "Partnership agreement dissolution dispute regarding buy-sell provisions. Valuation formula using three-year average EBITDA multiple applied to determine buyout price.",
+    "source": "business_law"
+  },
+  {
+    "id": "leg-017",
+    "domain": "legal",
+    "text": "Medical malpractice claim alleges surgical error during procedure. Standard of care analysis indicates deviation from accepted medical practice. Damages assessment $500 thousand.",
+    "source": "tort_law"
+  },
+  {
+    "id": "leg-018",
+    "domain": "legal",
+    "text": "Insurance coverage dispute regarding policy exclusion for equipment failure. Carrier denies claim relying on exclusion clause. Insured contends ambiguity favors coverage.",
+    "source": "insurance_law"
+  },
+  {
+    "id": "leg-019",
+    "domain": "legal",
+    "text": "Labor dispute involving union grievance over subcontracting decision. Arbitration hearing scheduled. Collective bargaining agreement governing dispute interpretation required.",
+    "source": "labor_law"
+  },
+  {
+    "id": "leg-020",
+    "domain": "legal",
+    "text": "Zoning variance application for residential property proposed commercial use. Comprehensive plan compliance assessment conducted. Variance request subject to public hearing.",
+    "source": "administrative_law"
+  }
+]

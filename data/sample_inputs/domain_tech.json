@@ -1,0 +1,122 @@
+[
+  {
+    "id": "tech-001",
+    "domain": "tech",
+    "text": "Microservice architecture deployed with Docker containers orchestrated by Kubernetes. Service mesh Istio manages inter-service communication with latency 5ms average.",
+    "source": "infrastructure"
+  },
+  {
+    "id": "tech-002",
+    "domain": "tech",
+    "text": "Machine learning model training pipeline built with TensorFlow achieving 94% accuracy on validation set. Feature engineering included embedding layers and attention mechanisms.",
+    "source": "ml_engineering"
+  },
+  {
+    "id": "tech-003",
+    "domain": "tech",
+    "text": "API rate limiting implemented at 1000 requests per minute per user. Circuit breaker pattern applied to prevent cascade failures. Response time p99 maintained below 500ms.",
+    "source": "backend_engineering"
+  },
+  {
+    "id": "tech-004",
+    "domain": "tech",
+    "text": "React component library refactored to TypeScript improving type safety. Component coverage increased from 45% to 92%. Build time reduction 35% after optimization.",
+    "source": "frontend_development"
+  },
+  {
+    "id": "tech-005",
+    "domain": "tech",
+    "text": "Database optimization revealed N+1 query problems reducing query time 80%. Index creation on frequently filtered columns improved search performance. Query explain plans analyzed.",
+    "source": "database_optimization"
+  },
+  {
+    "id": "tech-006",
+    "domain": "tech",
+    "text": "Cloud infrastructure migrated from on-premises to AWS. Auto-scaling configured to handle 3x normal traffic. Cost reduction 40% compared to legacy data center operations.",
+    "source": "cloud_engineering"
+  },
+  {
+    "id": "tech-007",
+    "domain": "tech",
+    "text": "Security vulnerability scanning revealed 12 high-risk issues and 34 medium-risk findings. Patch deployment automated through CI/CD pipeline. OWASP top 10 compliance verified.",
+    "source": "security_engineering"
+  },
+  {
+    "id": "tech-008",
+    "domain": "tech",
+    "text": "GraphQL API implementation replaced REST endpoints reducing over-fetching. Query complexity analysis prevents expensive queries. Network payload reduced 60%.",
+    "source": "api_development"
+  },
+  {
+    "id": "tech-009",
+    "domain": "tech",
+    "text": "Real-time data streaming pipeline using Apache Kafka with 500K messages per second throughput. Consumer groups scaled to 10 partitions. End-to-end latency 2 seconds.",
+    "source": "data_engineering"
+  },
+  {
+    "id": "tech-010",
+    "domain": "tech",
+    "text": "Mobile application built with React Native supporting iOS and Android platforms. Code reusability 85% across platforms. Native modules integrated for performance-critical operations.",
+    "source": "mobile_development"
+  },
+  {
+    "id": "tech-011",
+    "domain": "tech",
+    "text": "Automated testing suite with 2500 unit tests, 400 integration tests, and 150 end-to-end tests. Code coverage 87%. Continuous integration pipeline runs in 15 minutes.",
+    "source": "quality_assurance"
+  },
+  {
+    "id": "tech-012",
+    "domain": "tech",
+    "text": "DevOps pipeline configured with git-based workflow for infrastructure as code. Terraform modules manage cloud resources. Deployment automation reduced manual effort 90%.",
+    "source": "devops"
+  },
+  {
+    "id": "tech-013",
+    "domain": "tech",
+    "text": "Blockchain smart contract development using Solidity on Ethereum network. Gas optimization reduces transaction costs 35%. Security audit identified and fixed potential vulnerabilities.",
+    "source": "blockchain"
+  },
+  {
+    "id": "tech-014",
+    "domain": "tech",
+    "text": "Machine learning model deployed using FastAPI with inference latency 150ms. Model serving infrastructure scaled horizontally to handle 10K requests per second.",
+    "source": "model_serving"
+  },
+  {
+    "id": "tech-015",
+    "domain": "tech",
+    "text": "Observability stack implemented with Prometheus, Grafana, and ELK for centralized logging. Custom metrics track business KPIs and system health. Alert rules configured for anomalies.",
+    "source": "observability"
+  },
+  {
+    "id": "tech-016",
+    "domain": "tech",
+    "text": "API documentation automated using OpenAPI specification. Interactive Swagger interface available. API client SDK auto-generated for Python and JavaScript.",
+    "source": "documentation"
+  },
+  {
+    "id": "tech-017",
+    "domain": "tech",
+    "text": "Natural language processing model fine-tuned from BERT achieving 92% accuracy on sentiment classification task. Training used 500K labeled examples.",
+    "source": "nlp"
+  },
+  {
+    "id": "tech-018",
+    "domain": "tech",
+    "text": "Computer vision model deployed for real-time object detection with mAP 85.2%. Model optimization using quantization reduced memory footprint 80%.",
+    "source": "computer_vision"
+  },
+  {
+    "id": "tech-019",
+    "domain": "tech",
+    "text": "Data warehouse built with Snowflake storing 5 petabytes of historical data. Query performance optimized using clustering and partitioning. BI tool integration enables self-service analytics.",
+    "source": "analytics"
+  },
+  {
+    "id": "tech-020",
+    "domain": "tech",
+    "text": "Version control workflow using Git with trunk-based development strategy. Pull request reviews enforce code standards. Merge conflicts resolved through automated tooling.",
+    "source": "software_development"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ret-001",
+    "domain": "retail",
+    "text": "Q3 sales increased 18% year-over-year reaching $125 million. Comparable store sales grew 8%. Customer traffic increased 5% while average transaction value rose 3%.",
+    "source": "sales_report"
+  },
+  {
+    "id": "ret-002",
+    "domain": "retail",
+    "text": "Online channel now represents 35% of total sales up from 28% prior year. Mobile app adoption reached 2.1 million active users. Digital marketing spend increased 25%.",
+    "source": "ecommerce"
+  },
+  {
+    "id": "ret-003",
+    "domain": "retail",
+    "text": "Inventory turnover improved to 6.2x annually from 5.8x. Markdowns reduced 12% through better demand forecasting. Out-of-stock incidents decreased 15%.",
+    "source": "inventory_management"
+  },
+  {
+    "id": "ret-004",
+    "domain": "retail",
+    "text": "Customer loyalty program membership reached 5 million enrolled customers. Program members account for 60% of revenue. Repeat purchase rate 68% for members.",
+    "source": "customer_loyalty"
+  },
+  {
+    "id": "ret-005",
+    "domain": "retail",
+    "text": "Supply chain efficiency improvements reduced order-to-delivery time from 7 days to 4 days. Distribution center automation increased throughput 30%.",
+    "source": "supply_chain"
+  },
+  {
+    "id": "ret-006",
+    "domain": "retail",
+    "text": "Store expansion plan opened 15 new locations in high-growth markets. Average unit volume exceeded projections by 22%. Payback period shortened to 2.5 years.",
+    "source": "retail_operations"
+  },
+  {
+    "id": "ret-007",
+    "domain": "retail",
+    "text": "Merchandise mix optimization focused on private label brands generating 40% of sales. Private label margin 15 percentage points higher than national brands.",
+    "source": "merchandising"
+  },
+  {
+    "id": "ret-008",
+    "domain": "retail",
+    "text": "Omnichannel integration allows customers to buy online and pick up in-store. BOPIS transactions increased 45%. Customer satisfaction 4.6 out of 5 for this service.",
+    "source": "omnichannel"
+  },
+  {
+    "id": "ret-009",
+    "domain": "retail",
+    "text": "Pricing strategy employed dynamic pricing based on demand and inventory levels. Gross margin improved 120 basis points. Price elasticity analysis optimized price points.",
+    "source": "pricing"
+  },
+  {
+    "id": "ret-010",
+    "domain": "retail",
+    "text": "Employee training program improved customer service scores by 18%. Turnover rate decreased to 22% from 28%. Employee engagement survey showed improvement.",
+    "source": "human_resources"
+  },
+  {
+    "id": "ret-011",
+    "domain": "retail",
+    "text": "Sustainability initiative reduced carbon footprint 25% through renewable energy adoption. Packaging waste reduced 30% using eco-friendly materials.",
+    "source": "sustainability"
+  },
+  {
+    "id": "ret-012",
+    "domain": "retail",
+    "text": "Promotional campaigns launched for holiday season achieved 35% higher traffic than baseline. Email marketing open rate 28% and click rate 4.2%.",
+    "source": "marketing"
+  },
+  {
+    "id": "ret-013",
+    "domain": "retail",
+    "text": "Product category expansion added 500 new SKUs in electronics. Category growth rate 42% exceeding company average 15%. Selection intensity increased for target demographic.",
+    "source": "product_management"
+  },
+  {
+    "id": "ret-014",
+    "domain": "retail",
+    "text": "Customer experience redesign included store layout optimization and checkout process improvement. Checkout time reduced 3 minutes. Basket abandonment decreased 8%.",
+    "source": "store_design"
+  },
+  {
+    "id": "ret-015",
+    "domain": "retail",
+    "text": "Data analytics dashboard provides real-time visibility into sales, inventory, and customer metrics. Forecasting accuracy improved to 92% from 78%.",
+    "source": "business_intelligence"
+  },
+  {
+    "id": "ret-016",
+    "domain": "retail",
+    "text": "Supplier partnership program strengthened relationships with top 20 vendors. Volume rebates negotiated resulting in 3% cost savings. Delivery performance improved to 98%.",
+    "source": "vendor_management"
+  },
+  {
+    "id": "ret-017",
+    "domain": "retail",
+    "text": "Payment technology upgrade supports mobile wallets and contactless payments. Mobile payment transactions increased to 45% of total. Transaction security enhanced.",
+    "source": "payments"
+  },
+  {
+    "id": "ret-018",
+    "domain": "retail",
+    "text": "Return and exchange process streamlined allowing customer self-service return shipping. Return rate declined to 8% from 9.5%. Customer satisfaction increased.",
+    "source": "customer_service"
+  },
+  {
+    "id": "ret-019",
+    "domain": "retail",
+    "text": "Personalization engine recommends products based on browsing and purchase history. Recommendation click-through rate 12%. Recommended items account for 18% of sales.",
+    "source": "personalization"
+  },
+  {
+    "id": "ret-020",
+    "domain": "retail",
+    "text": "Social media engagement grew followers to 2.8 million across platforms. User-generated content campaigns increased brand mentions 65%. Influencer partnerships drove traffic.",
+    "source": "social_media"
+  }
+]

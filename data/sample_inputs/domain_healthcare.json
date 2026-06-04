@@ -1,0 +1,122 @@
+[
+  {
+    "id": "hc-001",
+    "domain": "healthcare",
+    "text": "Patient presents with acute myocardial infarction. Electrocardiogram shows ST-segment elevation. Troponin levels elevated at 2.5 ng/mL. Immediate coronary angiography recommended.",
+    "source": "hospital_admission_2024"
+  },
+  {
+    "id": "hc-002",
+    "domain": "healthcare",
+    "text": "Diagnosis: Type 2 diabetes mellitus with complications. Patient on metformin 1000mg twice daily and lisinopril 10mg once daily. Blood glucose control adequate at current dosage.",
+    "source": "clinical_notes"
+  },
+  {
+    "id": "hc-003",
+    "domain": "healthcare",
+    "text": "Pneumonia confirmed via chest X-ray showing consolidation in lower left lobe. Respiratory function tests indicate 65% predicted FEV1. Treatment initiated with azithromycin.",
+    "source": "radiology_report"
+  },
+  {
+    "id": "hc-004",
+    "domain": "healthcare",
+    "text": "Chronic obstructive pulmonary disease GOLD stage III. Patient reports increased dyspnea on exertion. Pulmonary function shows FEV1/FVC ratio of 0.52.",
+    "source": "pulmonology_visit"
+  },
+  {
+    "id": "hc-005",
+    "domain": "healthcare",
+    "text": "Acute appendicitis suspected. White blood cell count elevated at 18,500/μL. Abdominal ultrasound shows distended appendix. Emergency surgical consultation arranged.",
+    "source": "emergency_department"
+  },
+  {
+    "id": "hc-006",
+    "domain": "healthcare",
+    "text": "Hypertension management plan established. Blood pressure target less than 130/80 mmHg. Current regimen includes amlodipine and hydrochlorothiazide.",
+    "source": "primary_care"
+  },
+  {
+    "id": "hc-007",
+    "domain": "healthcare",
+    "text": "Atrial fibrillation paroxysmal type detected. Heart rate variable between 85-165 bpm. Anticoagulation therapy initiated with apixaban 5mg twice daily.",
+    "source": "cardiology"
+  },
+  {
+    "id": "hc-008",
+    "domain": "healthcare",
+    "text": "Osteoarthritis of bilateral knee joints with osteophyte formation. Pain level 7/10 requiring analgesic therapy. Physical therapy recommended three times weekly.",
+    "source": "orthopedic_consultation"
+  },
+  {
+    "id": "hc-009",
+    "domain": "healthcare",
+    "text": "Chronic kidney disease stage 3b with estimated glomerular filtration rate 35 mL/min. Urinalysis shows proteinuria 2.5 g/day. Nephrology follow-up scheduled.",
+    "source": "laboratory_results"
+  },
+  {
+    "id": "hc-010",
+    "domain": "healthcare",
+    "text": "Melanoma excised with clear margins. Breslow thickness 1.2 mm, Clark level III. No evidence of nodal involvement on sentinel lymph node biopsy.",
+    "source": "pathology_report"
+  },
+  {
+    "id": "hc-011",
+    "domain": "healthcare",
+    "text": "Migraine headaches with aura occurring 4-5 times monthly. Prophylactic therapy initiated with propranolol 80mg daily. Patient counseled on triggers.",
+    "source": "neurology"
+  },
+  {
+    "id": "hc-012",
+    "domain": "healthcare",
+    "text": "Gastroesophageal reflux disease GERD refractory to lifestyle modifications. Esophageal pH monitoring shows acid exposure 18% of time. Proton pump inhibitor therapy intensified.",
+    "source": "gastroenterology"
+  },
+  {
+    "id": "hc-013",
+    "domain": "healthcare",
+    "text": "Thyroid function tests show TSH 8.2 mIU/L indicating primary hypothyroidism. Free T4 low at 0.8 ng/dL. Levothyroxine replacement initiated at 50 mcg daily.",
+    "source": "endocrinology"
+  },
+  {
+    "id": "hc-014",
+    "domain": "healthcare",
+    "text": "Major depression disorder with moderate severity. PHQ-9 score 18. Fluoxetine initiated at 20mg daily with cognitive behavioral therapy referral.",
+    "source": "psychiatry"
+  },
+  {
+    "id": "hc-015",
+    "domain": "healthcare",
+    "text": "Bacterial pneumonia with positive sputum culture for Streptococcus pneumoniae. Antibiotic sensitivity shows susceptibility to penicillin. Intravenous therapy initiated.",
+    "source": "infectious_disease"
+  },
+  {
+    "id": "hc-016",
+    "domain": "healthcare",
+    "text": "Anemia with hemoglobin 8.5 g/dL. Iron studies indicate iron deficiency. Source of bleeding investigation ongoing. Ferrous sulfate supplementation prescribed.",
+    "source": "hematology"
+  },
+  {
+    "id": "hc-017",
+    "domain": "healthcare",
+    "text": "Diabetic retinopathy nonproliferative type detected on fundoscopy. Microaneurysms and hemorrhages observed. Tight glycemic control emphasized.",
+    "source": "ophthalmology"
+  },
+  {
+    "id": "hc-018",
+    "domain": "healthcare",
+    "text": "Benign prostatic hyperplasia causing urinary obstruction. International prostate symptom score 21. Tamsulosin initiated at 0.4mg daily.",
+    "source": "urology"
+  },
+  {
+    "id": "hc-019",
+    "domain": "healthcare",
+    "text": "Rheumatoid arthritis with bilateral hand joint involvement. Rheumatoid factor positive at 85 IU/mL. Disease-modifying antirheumatic drug therapy started.",
+    "source": "rheumatology"
+  },
+  {
+    "id": "hc-020",
+    "domain": "healthcare",
+    "text": "Acute sinusitis following viral upper respiratory infection. Computed tomography confirms maxillary sinus opacification. Nasal decongestant and antibiotics prescribed.",
+    "source": "otolaryngology"
+  }
+]
