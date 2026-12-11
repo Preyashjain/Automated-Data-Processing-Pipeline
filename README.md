@@ -1,6 +1,6 @@
 # Automated Data Processing Pipeline
 
-A production-grade Python ML/NLP pipeline for automated document classification across 6 business domains.
+A Python ML/NLP pipeline with a Flask API that classifies short documents into 6 business domains.
 
 ## Project Overview
 
@@ -13,7 +13,7 @@ This pipeline automatically processes raw text documents, extracts features usin
 - **Education**: Course materials, academic research, student assessments
 - **Retail**: Sales reports, inventory management, customer reviews
 
-The system achieves **85%+ accuracy** across all domains through a combination of spaCy NLP, HuggingFace embeddings, and Scikit-learn classification.
+It combines spaCy features, HuggingFace sentence embeddings and a scikit-learn classifier. On the 120 bundled sample texts (20 per domain), 5-fold cross-validation reports about 92% accuracy. That sample set is small and easy, so treat the number as a sanity check rather than a benchmark.
 
 ## Architecture
 
@@ -345,23 +345,9 @@ The project includes comprehensive test coverage:
 
 ## Performance
 
-### Classification Accuracy
+On the 120 bundled sample texts (20 per domain), `scripts/train_classifier.py` reports about 92% accuracy with 5-fold cross-validation. The texts are short and clearly separated by domain, so real-world documents would need a larger, harder test set before the number means much.
 
-Achieved **92% accuracy** on sample data with 5-fold cross-validation:
-- All 6 domains represented equally (20 records each)
-- Mean accuracy: 92% ± 0% (std dev)
-- Confidence scores calibrated 0-1 range
-
-### Throughput
-
-- **Feature extraction**: ~2-3 records/second (depends on text length)
-- **Classification**: ~10-20 predictions/second
-- **Total latency**: 5-10 seconds per job (100 records)
-
-### Resource Usage
-
-- **Memory**: ~2.5 GB (spaCy model + HuggingFace transformer)
-- **Disk**: ~800 MB (trained models + dependencies)
+Feature extraction loads a spaCy model and a sentence-transformer, so expect a few GB of memory and a slow first run while models download.
 
 ## Development
 
